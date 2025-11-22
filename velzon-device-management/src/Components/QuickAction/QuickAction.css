@@ -1,0 +1,156 @@
+
+
+.quick-actions {
+  margin-bottom: 20px;
+  
+}
+
+.quick-actions .card-title {
+  margin-bottom: 15px;
+  color: #495057;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 90px;
+}
+
+.action-btn:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.action-icon {
+  width: 43px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  border-radius: 50%;
+  padding: 8px;
+  margin-right: 7px;
+}
+
+
+.device {
+  font-size: 10px;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 2px;
+  text-align: start;
+}
+
+.locktext {
+  font-size: 14px;
+  color: #6c757d;
+  font-weight: bold;
+  margin-left: 1px;
+}
+
+
+
+.action-btn > div:nth-child(3) {
+  margin-left: auto;
+}
+
+.action-btn svg {
+  color: #6c757d;
+}
+
+
+.actions-grid .action-btn:nth-child(n+9) {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  min-height: 60px;
+  justify-content: flex-start;
+}
+
+.actions-grid .action-btn:nth-child(n+9):hover {
+  background-color: #e9ecef;
+}
+
+.text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #495057;
+  text-align:start;
+}
+
+
+.actions-grid .action-btn:nth-child(n+17) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+}
+
+.text1, .text2 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #495057;
+}
+
+ .img2 {
+  width: 90px;
+  height: 50px;
+  object-fit: contain;
+   margin-left: 80px;
+}
+
+.img{
+    width: 90px;
+  height: 50px;
+  object-fit: contain;
+   margin-left: 70px;
+}
+.img1{
+
+   width: 90px;
+  height: 50px;
+  object-fit: contain;
+   margin-left: 95px;
+}
+
+.img3 
+{
+  width: 90px;
+  height: 50px;
+  object-fit: contain;
+  margin-left: 30px;
+}
+
+@media (max-width: 1200px) {
+  .actions-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .actions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+}

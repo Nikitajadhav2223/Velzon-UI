@@ -1,0 +1,161 @@
+.location-card {
+  margin-bottom: 20px;
+}
+
+.location-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.location-update-time {
+  font-size: 14px;
+  color: #666;
+}
+
+.fetch-location-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.fetch-location-btn:hover {
+  background-color: #5a52d5;
+}
+
+.map-container {
+  position: relative;
+  height: 300px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.map-placeholder {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #e9ecef;
+  background-image: url('https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14885.632982347828!2d72.79468823389608!3d21.15964043269626!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe45a8bd0933b598!2sSurat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1678886400000');
+  background-size: cover;
+  background-position: center;
+}
+
+.location-pin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -100%);
+  width: 20px;
+  height: 20px;
+  background-color: #ff4757;
+  border-radius: 50% 50% 50% 0;
+  transform: translate(-50%, -100%) rotate(-45deg);
+  border: 2px solid white;
+}
+
+/* Map labels */
+.map-label-surat {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 10px);
+  font-weight: bold;
+  color: #333;
+}
+
+.map-label-libra {
+  position: absolute;
+  top: 40%;
+  left: 60%;
+  font-size: 12px;
+  color: #555;
+}
+
+.map-label-kadodara {
+  position: absolute;
+  top: 30%;
+  left: 40%;
+  font-size: 12px;
+  color: #555;
+}
+
+.map-label-palsana {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  font-size: 12px;
+  color: #555;
+}
+
+.map-label-kamrej {
+  position: absolute;
+  top: 45%;
+  left: 30%;
+  font-size: 12px;
+  color: #555;
+}
+
+.map-label-sanctuary {
+  position: absolute;
+  bottom: 20%;
+  right: 30%;
+  font-size: 12px;
+  color: #555;
+}
+
+/* Road lines */
+.road {
+  position: absolute;
+  background-color: #ddd;
+}
+
+.road-56 {
+  top: 35%;
+  left: 20%;
+  width: 60%;
+  height: 2px;
+  transform: rotate(15deg);
+}
+
+.road-165 {
+  top: 45%;
+  left: 30%;
+  width: 40%;
+  height: 2px;
+  transform: rotate(-10deg);
+}
+
+.road-48 {
+  top: 55%;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  transform: rotate(5deg);
+}
+
+.road-53 {
+  top: 40%;
+  left: 35%;
+  width: 30%;
+  height: 2px;
+  transform: rotate(25deg);
+}
+
+.location-info {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.location-icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
